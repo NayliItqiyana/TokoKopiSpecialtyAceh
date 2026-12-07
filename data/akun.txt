@@ -1,0 +1,5 @@
+# role|id|username|password|nama
+ADMIN|A001|rahada|rahada123|Rahada
+CUSTOMER|C001|nayli|nayli123|Nayli
+CUSTOMER|C002|najla|najla123|Najla
+CUSTOMER|C003|tara|tara123|Tara
