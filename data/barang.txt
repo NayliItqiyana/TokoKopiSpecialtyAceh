@@ -1,0 +1,19 @@
+# id|nama|kategori(BIJI/BUBUK/ALAT)|harga|stok|atribut1|atribut2
+K001|Gayo Arabica Honey Process 250g|BIJI|95000|30|250|Medium
+K002|Gayo Arabica Natural 250g|BIJI|90000|30|250|Medium
+K003|Gayo Wine Process 200g|BIJI|120000|20|200|Light
+K004|Gayo Peaberry 250g|BIJI|100000|25|250|Medium-Dark
+K005|Gayo Arabica Full Wash 250g|BIJI|85000|40|250|Medium
+K006|Gayo Arabica Dark Roast 500g|BIJI|160000|15|500|Dark
+K007|Robusta Pidie 250g|BIJI|55000|35|250|Dark
+K008|Ulee Kareng Bubuk Klasik 200g|BUBUK|35000|50|200|Halus
+K009|Ulee Kareng Bubuk Klasik 500g|BUBUK|65000|30|500|Halus
+K010|Gayo Arabica Bubuk Filter 200g|BUBUK|80000|25|200|Sedang
+K011|Gayo Arabica Bubuk Espresso 200g|BUBUK|85000|25|200|Halus
+K012|Kopi Sanger Sachet isi 10|BUBUK|45000|60|250|Instan Susu
+K013|Dripper V60 Keramik 02|ALAT|75000|20|Keramik|1-4 cup
+K014|French Press 600ml|ALAT|120000|15|Kaca dan Stainless|600 ml
+K015|Grinder Manual Burr|ALAT|180000|12|Stainless|25 gram
+K016|Gooseneck Kettle 600ml|ALAT|250000|10|Stainless|600 ml
+K017|Timbangan Kopi Digital|ALAT|150000|10|ABS|2 kg
+K018|Kertas Filter V60 isi 100|ALAT|45000|40|Kertas|100 lembar
